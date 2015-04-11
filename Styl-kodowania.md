@@ -16,6 +16,7 @@
 * zmienne globalne są nazywane tak jak typy, ale preferowane jest tutaj użycie singletonów
 
 **Przykład (wcięcia - 4 spacje na jeden poziom, styl 1TBS)**
+
     class MyClass {
     public:
         MyClass();
