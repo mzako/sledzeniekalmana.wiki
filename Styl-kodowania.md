@@ -8,9 +8,9 @@
 * każda klasa powinna być poprzedzona blokiem komentarza, który opisuje jej odpowiedzialność
 * komentarze formatować zgodnie z zasadami definiowanymi przez program Doxygen
 Stosujemy następujący styl:
-` /**`
-`* Tu tekst`
-`*/`
+` /**
+* Tu tekst
+*/`
 * nazwa przestrzeni nazw lub pakietu składa się wyłącznie z małych liter
 * nazwy typów: klas, struktur, wyliczeń, definicji typów (typedef), parametry szablonów zaczynają się wielką literą, pozostałe są małe. Jeżeli w takiej nazwie wykorzystuje się wiele słów, każde słowo na wielką pierwszą literę, np. 'MyClass'
 * nazwy funkcji, metod rozpoczynają się małą literą, wewnątrz tych nazw można używać wielkich liter aby zwiększyć czytelność, np. dla nazw składających się z wielu słów, np. 'callAgain'
@@ -24,7 +24,7 @@ Stosujemy następujący styl:
 `public:`
 `    MyClass();`
 `    void methodOne(int first_param);`
-``  
+` `  
 `    enum Color { BLACK, DARK_GREEN, BLUE, WHITE };`
 `private:`
 `    Color color_;`
