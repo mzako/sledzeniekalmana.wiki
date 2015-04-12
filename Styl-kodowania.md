@@ -7,7 +7,7 @@
 * każdy plik źródłowy oraz nagłówkowy powinien rozpoczynać się blokiem komentarza zawierającym opis
 * każda klasa powinna być poprzedzona blokiem komentarza, który opisuje jej odpowiedzialność
 * komentarze formatować zgodnie z zasadami definiowanymi przez program Doxygen
-Stosujemy następujący styl:
+
 
     /**
     * znacznik1
