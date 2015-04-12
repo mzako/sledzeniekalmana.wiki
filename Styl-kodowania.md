@@ -10,8 +10,8 @@
 Stosujemy następujący styl:
 
     /**
-    * \znacznik1
-    * \znacznik2
+    * znacznik1
+    * znacznik2
     * Tu tekst opisu
     */
 
